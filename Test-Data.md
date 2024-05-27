@@ -1,6 +1,6 @@
 `user-credentials.json`
 
-```{
+`{
     "name": "Testuser_1",
     "email": "testuser_1@gmail.com",
     "password": "Testpass1!",
@@ -21,5 +21,5 @@
     "CVC": "123",
     "expirationMonth": "12",
     "expirationYear": "25"
-}```
+}`
 
