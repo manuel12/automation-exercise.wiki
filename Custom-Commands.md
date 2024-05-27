@@ -68,3 +68,39 @@ _Searches for a product using the search box._
 
 Parameters:  
 * _productQuery_ -The query string for the product search.
+
+
+
+### `getUserByAPI`
+
+_Retrieves user details by making an API request._
+
+Parameters:  
+* _email_ -Email of the user.
+
+
+
+### `loginUserWithAPI`
+
+_Logins a user by making an API request._
+
+Parameters:  
+* _userCredentials_ -Object containing user credentials.
+
+
+
+### `registerUserByAPI`
+
+_Registers a user by making an API request._
+
+Parameters:  
+* _userCredentials_ -Object containing user credentials.
+
+
+
+### `deleteUserByAPI`
+
+_Deletes a user account by making an API request._
+
+Parameters:  
+* _userCredentials_ -Object containing user credentials.
