@@ -71,7 +71,7 @@ Parameters:
 
 
 
-### `getUserByAPI`
+### `getUserWithAPI`
 
 _Retrieves user details by making an API request._
 
@@ -89,7 +89,7 @@ Parameters:
 
 
 
-### `registerUserByAPI`
+### `registerUserWithAPI`
 
 _Registers a user by making an API request._
 
@@ -98,7 +98,7 @@ Parameters:
 
 
 
-### `deleteUserByAPI`
+### `deleteUserWithAPI`
 
 _Deletes a user account by making an API request._
 
