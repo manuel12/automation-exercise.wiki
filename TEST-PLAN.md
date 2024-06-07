@@ -1,0 +1,26 @@
+# Test Plan
+
+## Most Important Features:
+* Register
+* Login
+* Logout
+* Add a product to cart
+* Add a product to cart after changing quantity
+* Change product quantity after adding to cart
+* Remove a product from cart
+* Leave a product review
+* Subscribe to newsletter
+* Subscribe to newsletter from cart
+* Navigate categories and check products
+* Navigate brands and check products
+
+
+
+
+## Types of Tests:
+
+## Spreadsheet Test Cases:
+
+## Test Scripts:
+
+## Test Reports:
