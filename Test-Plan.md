@@ -12,7 +12,14 @@
 * Navigate categories and check products
 * Navigate brands and check products
 
-# Types of Tests:
+# Types of Tests:4
+* API tests
+* E2E tests
+* Functional tests
+* Smoke tests
+* Responsiveness tests
+* Accessibility tests
+* Cross-browser tests
 
 # Spreadsheet Test Cases:
 
