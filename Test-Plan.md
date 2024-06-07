@@ -1,6 +1,4 @@
-# Test Plan
-
-## Most Important Features:
+# Most Important Features:
 * Register
 * Login
 * Logout
@@ -14,13 +12,10 @@
 * Navigate categories and check products
 * Navigate brands and check products
 
+# Types of Tests:
 
+# Spreadsheet Test Cases:
 
+# Test Scripts:
 
-## Types of Tests:
-
-## Spreadsheet Test Cases:
-
-## Test Scripts:
-
-## Test Reports:
+# Test Reports:
