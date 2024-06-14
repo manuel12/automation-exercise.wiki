@@ -14,12 +14,11 @@
 
 # Types of Tests:4
 * API tests
-* E2E tests
-* Functional tests
-* Smoke tests
+* E2E smoke tests
 * Responsiveness tests
-* Accessibility tests
 * Cross-browser tests
+* Accessibility tests
+
 
 # Spreadsheet Test Cases:
 
