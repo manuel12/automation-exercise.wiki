@@ -12,7 +12,7 @@
 * Navigate categories and check products
 * Navigate brands and check products
 
-# Types of Tests:4
+# Types of Tests:
 * API tests
 * E2E smoke tests
 * Responsiveness tests
